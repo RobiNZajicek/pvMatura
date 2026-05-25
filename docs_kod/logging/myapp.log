@@ -1,0 +1,5 @@
+INFO:__main__:Started
+INFO:mylib:Doing something
+INFO:mylib:Scitam 3 + 5
+INFO:mylib:Vysledek = 8
+INFO:__main__:Finished
